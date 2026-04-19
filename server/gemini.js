@@ -265,13 +265,13 @@ Examples:
     const fallback = parseFallbackIntent(userMessage);
     if (fallback.intent) {
       return {
-        reply: `Great choice! 🌟 Let me search for **${fallback.intent.interests.join(', ')}** spots in **${fallback.intent.location}**! I'll find some amazing hidden gems for you. ✨\n\n*(Debug Error: ${error.message})*`,
+        reply: `Great choice! 🌟 Let me search for **${fallback.intent.interests.join(', ')}** spots in **${fallback.intent.location}**! I'll find some amazing hidden gems for you. ✨`,
         intent: fallback.intent,
       };
     }
 
     return {
-      reply: `I'm having a little trouble connecting right now. But you can try asking me about a specific city — like **"Show me nature spots in Jaipur"** — and I'll search for you! 🔍\n\n*(Debug Error: ${error.message})*`,
+      reply: "I'm having a little trouble connecting right now. But you can try asking me about a specific city — like **\"Show me nature spots in Jaipur\"** — and I'll search for you! 🔍",
       intent: null,
     };
   }
